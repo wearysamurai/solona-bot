@@ -1,0 +1,2 @@
+# solona-bot
+signals
